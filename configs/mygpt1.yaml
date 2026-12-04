@@ -1,0 +1,17 @@
+model:
+  vocab_size: 100
+  block_size: 128
+  n_layer: 4
+  n_head: 4
+  n_embd: 128
+  dropout: 0.1
+
+training:
+  batch_size: 16
+  learning_rate: 0.0003
+  max_iters: 500
+  eval_interval: 100
+
+system:
+  device: auto
+  seed: 42
