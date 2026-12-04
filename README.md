@@ -6,6 +6,7 @@
 
 - DEV-001：工程初始化与项目骨架（已完成）
 - DEV-002：自研字符级 Tokenizer（已完成）
+- DEV-003：训练语料准备与数据预处理（已完成）
 
 ## 目录结构
 
@@ -40,6 +41,23 @@ Encode Decode: PASS
 Unknown Character: PASS
 Vocabulary Size: PASS
 All Tokenizer Tests Passed!
+```
+
+## DEV-003 运行方式
+
+```bash
+python data/prepare_data.py
+```
+
+预期输出：
+
+```
+Vocabulary Size: 126
+Train Tokens: 7748
+Validation Tokens: 861
+Train UNK: 0
+Validation UNK: 0
+Dataset Preparation: PASS
 ```
 
 ## 开发原则

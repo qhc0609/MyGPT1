@@ -1,0 +1,12 @@
+{
+    "project": "MyGPT1",
+    "tokenizer": "Character-level",
+    "train_ratio": 0.9,
+    "raw_characters": 8609,
+    "train_tokens": 7748,
+    "val_tokens": 861,
+    "vocab_size": 126,
+    "unk_id": 1,
+    "train_unk_count": 0,
+    "val_unk_count": 0
+}
